@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ArtemisRoot Condition="'$(ArtemisRoot)' == ''">$(ProgramFiles)\Artemis</ArtemisRoot>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.3.1</Version>
+    <DebugType>none</DebugType>
+    <UseSharedCompilation>false</UseSharedCompilation>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Artemis.Core" HintPath="$(ArtemisRoot)\Artemis.Core.dll" Private="false" />
+    <Reference Include="Avalonia.Base" HintPath="$(ArtemisRoot)\Avalonia.Base.dll" Private="false" />
+    <EmbeddedResource Include="..\..\..\Aplicativo\slstudio\partituras.rgb" LogicalName="Lumen.Tracks" />
+    <EmbeddedResource Include="..\..\..\Aplicativo\slstudio\artemis-modelo.json" LogicalName="Lumen.Profile" />
+    <Reference Include="SkiaSharp" HintPath="$(ArtemisRoot)\SkiaSharp.dll" Private="false" />
+    <Reference Include="RGB.NET.Core" HintPath="$(ArtemisRoot)\RGB.NET.Core.dll" Private="false" />
+    <Reference Include="RGB.NET.Layout" HintPath="$(ArtemisRoot)\RGB.NET.Layout.dll" Private="false" />
+    <None Update="plugin.json;SL40.xml" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

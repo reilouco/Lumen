@@ -1,0 +1,54 @@
+name: Bug report / Relatar uma falha
+description: Show what went wrong and how to reproduce it. / Descreva o problema e como reproduzir.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **English or Portuguese is welcome.** Use synthetic examples. Do not trigger an overheating or radio-loss event to reproduce a fault. For sensitive reports, see [SECURITY.md](https://github.com/reilouco/Lumen/blob/main/SECURITY.md).
+
+        **Pode escrever em português ou inglês.** Use dados fictícios. Não provoque aquecimento ou perda de rádio. Para informações sensíveis, consulte a política de segurança acima.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / Área
+      options:
+        - Simulator / Simulador
+        - Windows client / Cliente Windows
+        - Artemis and RGB / Artemis e iluminação
+        - Keyboard / Teclado
+        - LCD
+        - Spotify or Home Assistant / Spotify ou Home Assistant
+        - CPU cooling or service / Refrigeração da CPU ou serviço
+        - Build or documentation / Compilação ou documentação
+        - Other / Outra
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit, operating system / Versão ou commit, sistema operacional
+      placeholder: "Lumen 0.1.6, Windows 11 x64, Python 3.14"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happened, step by step? / O que aconteceu, passo a passo?
+      description: Include the connection type if relevant. / Se relevante, indique o tipo de conexão.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual results / Resultado esperado e observado
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Public report / Relato público
+      options:
+        - label: "I removed personal data, IDs, logs and credentials. / Removi dados pessoais, identificadores, registros privados e credenciais."
+          required: true

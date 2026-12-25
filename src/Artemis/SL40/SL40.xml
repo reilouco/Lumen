@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Device xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>SL Wireless LCD 120</Name>
+  <Description>SL vertical à esquerda das memórias. Cada lado tem 12 pontos internos e 8 externos.</Description>
+  <Author>SL Studio local</Author>
+  <Type>Fan</Type>
+  <Vendor>Lian Li</Vendor>
+  <Model>12SLLCD1W1B</Model>
+  <Width>172</Width>
+  <Height>239</Height>
+  <LedUnitWidth>1</LedUnitWidth>
+  <LedUnitHeight>1</LedUnitHeight>
+  <Leds>
+    <Led Id="Fan1"><X>39</X><Y>0</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan2"><X>25</X><Y>20</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan3"><X>11</X><Y>40</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan4"><X>11</X><Y>60</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan5"><X>11</X><Y>80</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan6"><X>11</X><Y>100</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan7"><X>11</X><Y>120</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan8"><X>11</X><Y>140</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan9"><X>11</X><Y>160</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan10"><X>11</X><Y>180</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan11"><X>25</X><Y>200</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan12"><X>39</X><Y>220</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan13"><X>0</X><Y>0</Y><Width>8</Width><Height>19</Height></Led>
+    <Led Id="Fan14"><X>0</X><Y>31.428571</Y><Width>8</Width><Height>19</Height></Led>
+    <Led Id="Fan15"><X>0</X><Y>62.857143</Y><Width>8</Width><Height>19</Height></Led>
+    <Led Id="Fan16"><X>0</X><Y>94.285714</Y><Width>8</Width><Height>19</Height></Led>
+    <Led Id="Fan17"><X>0</X><Y>125.714286</Y><Width>8</Width><Height>19</Height></Led>
+    <Led Id="Fan18"><X>0</X><Y>157.142857</Y><Width>8</Width><Height>19</Height></Led>
+    <Led Id="Fan19"><X>0</X><Y>188.571429</Y><Width>8</Width><Height>19</Height></Led>
+    <Led Id="Fan20"><X>0</X><Y>220</Y><Width>8</Width><Height>19</Height></Led>
+    <Led Id="Fan21"><X>121</X><Y>0</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan22"><X>135</X><Y>20</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan23"><X>149</X><Y>40</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan24"><X>149</X><Y>60</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan25"><X>149</X><Y>80</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan26"><X>149</X><Y>100</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan27"><X>149</X><Y>120</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan28"><X>149</X><Y>140</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan29"><X>149</X><Y>160</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan30"><X>149</X><Y>180</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan31"><X>135</X><Y>200</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan32"><X>121</X><Y>220</Y><Width>12</Width><Height>19</Height></Led>
+    <Led Id="Fan33"><X>164</X><Y>0</Y><Width>8</Width><Height>19</Height></Led>
+    <Led Id="Fan34"><X>164</X><Y>31.428571</Y><Width>8</Width><Height>19</Height></Led>
+    <Led Id="Fan35"><X>164</X><Y>62.857143</Y><Width>8</Width><Height>19</Height></Led>
+    <Led Id="Fan36"><X>164</X><Y>94.285714</Y><Width>8</Width><Height>19</Height></Led>
+    <Led Id="Fan37"><X>164</X><Y>125.714286</Y><Width>8</Width><Height>19</Height></Led>
+    <Led Id="Fan38"><X>164</X><Y>157.142857</Y><Width>8</Width><Height>19</Height></Led>
+    <Led Id="Fan39"><X>164</X><Y>188.571429</Y><Width>8</Width><Height>19</Height></Led>
+    <Led Id="Fan40"><X>164</X><Y>220</Y><Width>8</Width><Height>19</Height></Led>
+  </Leds>
+</Device>

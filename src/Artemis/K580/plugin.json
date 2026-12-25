@@ -1,0 +1,12 @@
+{
+  "Guid": "e37132c3-eab1-48fd-970a-5fba6d14b580",
+  "MinimumVersion": "1.2026.1127.3",
+  "Name": "Lumen · Redragon K580PRO",
+  "Author": "ReiLouco",
+  "Icon": "Keyboard",
+  "Description": "Mapa ANSI com 104 LEDs endereçáveis. Selecione Artemis em Lumen › Teclado para receber as cores por USB. Este plugin envia somente cores para o Lumen.",
+  "Version": "1.0.0",
+  "Main": "Artemis.Plugins.Devices.LumenK580.dll",
+  "Platforms": "Windows",
+  "RequiresAdmin": false
+}

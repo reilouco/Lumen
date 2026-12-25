@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <UseAppHost>false</UseAppHost><OutputType>Exe</OutputType>
+    <ArtemisRoot>$(ProgramFiles)\Artemis</ArtemisRoot>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UseSharedCompilation>false</UseSharedCompilation>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Avalonia.Base" HintPath="$(ArtemisRoot)\Avalonia.Base.dll" Private="true" />
+    <Reference Include="Artemis.Storage" HintPath="$(ArtemisRoot)\Artemis.Storage.dll" Private="true" />
+    <Reference Include="Artemis.Core" HintPath="$(ArtemisRoot)\Artemis.Core.dll" Private="true" />
+    <Reference Include="RGB.NET.Core" HintPath="$(ArtemisRoot)\RGB.NET.Core.dll" Private="true" />
+    <Reference Include="SkiaSharp" HintPath="$(ArtemisRoot)\SkiaSharp.dll" Private="true" />
+  </ItemGroup>
+</Project>

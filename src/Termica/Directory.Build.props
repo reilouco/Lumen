@@ -1,0 +1,19 @@
+<Project>
+  <PropertyGroup>
+    <Version Condition="'$(MSBuildProjectName)' == 'Nucleo'">0.1.5</Version>
+    <Version Condition="'$(MSBuildProjectName)' != 'Supervisor' And '$(MSBuildProjectName)' != 'Nucleo'">0.1.2</Version>
+    <Version Condition="'$(MSBuildProjectName)' == 'Supervisor'">0.1.1</Version>
+    <Company>ReiLouco</Company>
+    <Product>Lumen · CPU AMD e Intel</Product>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>false</SelfContained>
+    <DebugType>none</DebugType>
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildThisFileDirectory)=Lumen/</PathMap>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(MSBuildThisFileDirectory)Comum/*.cs" Link="Leitura/%(Filename)%(Extension)" />
+    <Compile Include="$(MSBuildThisFileDirectory)Canal/CanalLeitura.cs" Condition="'$(MSBuildProjectName)' != 'Supervisor'" Link="Leitura/CanalLeitura.cs" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Device xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>K580PRO VATA</Name>
+  <Description>ANSI US · 104 teclas RGB · USB via Lumen</Description>
+  <Author>ReiLouco</Author>
+  <Type>Keyboard</Type>
+  <Vendor>Redragon</Vendor>
+  <Model>K580RGB-PRO</Model>
+  <Width>450</Width>
+  <Height>125</Height>
+  <LedUnitWidth>1</LedUnitWidth>
+  <LedUnitHeight>1</LedUnitHeight>
+  <Leds>
+    <Led Id="Keyboard_Escape"><X>1</X><Y>1</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_F1"><X>41</X><Y>1</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_F2"><X>61</X><Y>1</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_F3"><X>81</X><Y>1</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_F4"><X>101</X><Y>1</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_F5"><X>131</X><Y>1</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_F6"><X>151</X><Y>1</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_F7"><X>171</X><Y>1</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_F8"><X>191</X><Y>1</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_F9"><X>221</X><Y>1</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_F10"><X>241</X><Y>1</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_F11"><X>261</X><Y>1</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_F12"><X>281</X><Y>1</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_PrintScreen"><X>311</X><Y>1</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_ScrollLock"><X>331</X><Y>1</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_PauseBreak"><X>351</X><Y>1</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_GraveAccentAndTilde"><X>1</X><Y>26</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_1"><X>21</X><Y>26</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_2"><X>41</X><Y>26</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_3"><X>61</X><Y>26</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_4"><X>81</X><Y>26</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_5"><X>101</X><Y>26</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_6"><X>121</X><Y>26</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_7"><X>141</X><Y>26</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_8"><X>161</X><Y>26</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_9"><X>181</X><Y>26</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_0"><X>201</X><Y>26</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_MinusAndUnderscore"><X>221</X><Y>26</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_EqualsAndPlus"><X>241</X><Y>26</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_Backspace"><X>261</X><Y>26</Y><Width>38</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_Insert"><X>311</X><Y>26</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_Home"><X>331</X><Y>26</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_PageUp"><X>351</X><Y>26</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_NumLock"><X>371</X><Y>26</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_NumSlash"><X>391</X><Y>26</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_NumAsterisk"><X>411</X><Y>26</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_NumMinus"><X>431</X><Y>26</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_Tab"><X>1</X><Y>46</Y><Width>28</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_Q"><X>31</X><Y>46</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_W"><X>51</X><Y>46</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_E"><X>71</X><Y>46</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_R"><X>91</X><Y>46</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_T"><X>111</X><Y>46</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_Y"><X>131</X><Y>46</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_U"><X>151</X><Y>46</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_I"><X>171</X><Y>46</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_O"><X>191</X><Y>46</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_P"><X>211</X><Y>46</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_BracketLeft"><X>231</X><Y>46</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_BracketRight"><X>251</X><Y>46</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_Backslash"><X>271</X><Y>46</Y><Width>28</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_Delete"><X>311</X><Y>46</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_End"><X>331</X><Y>46</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_PageDown"><X>351</X><Y>46</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_Num7"><X>371</X><Y>46</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_Num8"><X>391</X><Y>46</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_Num9"><X>411</X><Y>46</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_NumPlus"><X>431</X><Y>46</Y><Width>18</Width><Height>38</Height></Led>
+    <Led Id="Keyboard_CapsLock"><X>1</X><Y>66</Y><Width>33</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_A"><X>36</X><Y>66</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_S"><X>56</X><Y>66</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_D"><X>76</X><Y>66</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_F"><X>96</X><Y>66</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_G"><X>116</X><Y>66</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_H"><X>136</X><Y>66</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_J"><X>156</X><Y>66</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_K"><X>176</X><Y>66</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_L"><X>196</X><Y>66</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_SemicolonAndColon"><X>216</X><Y>66</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_ApostropheAndDoubleQuote"><X>236</X><Y>66</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_Enter"><X>256</X><Y>66</Y><Width>43</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_Num4"><X>371</X><Y>66</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_Num5"><X>391</X><Y>66</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_Num6"><X>411</X><Y>66</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_LeftShift"><X>1</X><Y>86</Y><Width>43</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_Z"><X>46</X><Y>86</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_X"><X>66</X><Y>86</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_C"><X>86</X><Y>86</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_V"><X>106</X><Y>86</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_B"><X>126</X><Y>86</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_N"><X>146</X><Y>86</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_M"><X>166</X><Y>86</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_CommaAndLessThan"><X>186</X><Y>86</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_PeriodAndBiggerThan"><X>206</X><Y>86</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_SlashAndQuestionMark"><X>226</X><Y>86</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_RightShift"><X>246</X><Y>86</Y><Width>53</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_ArrowUp"><X>331</X><Y>86</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_Num1"><X>371</X><Y>86</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_Num2"><X>391</X><Y>86</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_Num3"><X>411</X><Y>86</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_LeftCtrl"><X>1</X><Y>106</Y><Width>23</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_LeftGui"><X>26</X><Y>106</Y><Width>23</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_LeftAlt"><X>51</X><Y>106</Y><Width>23</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_Space"><X>76</X><Y>106</Y><Width>123</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_RightAlt"><X>201</X><Y>106</Y><Width>23</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_Function"><X>226</X><Y>106</Y><Width>23</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_Application"><X>251</X><Y>106</Y><Width>23</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_RightCtrl"><X>276</X><Y>106</Y><Width>23</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_ArrowLeft"><X>311</X><Y>106</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_ArrowDown"><X>331</X><Y>106</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_ArrowRight"><X>351</X><Y>106</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_Num0"><X>371</X><Y>106</Y><Width>38</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_NumPeriodAndDelete"><X>411</X><Y>106</Y><Width>18</Width><Height>18</Height></Led>
+    <Led Id="Keyboard_NumEnter"><X>431</X><Y>86</Y><Width>18</Width><Height>38</Height></Led>
+  </Leds>
+</Device>

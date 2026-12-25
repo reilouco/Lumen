@@ -1,0 +1,7 @@
+# Windows x64, CPython 3.14 with Tcl/Tk. The simulator uses only the standard library.
+Pillow==12.3.0
+numpy==2.5.5
+opencv-python==5.1.0.95
+imageio-ffmpeg==0.8.2
+pystray==0.19.5
+six==1.17.0

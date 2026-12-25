@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PlatformTarget>x64</PlatformTarget>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <AssemblyName>ProvasCPU</AssemblyName>
+    <StartupObject>Nucleo.Provas</StartupObject>
+    <DefineConstants>$(DefineConstants);LUMEN_LAB</DefineConstants>
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>false</SelfContained>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <DebugType>none</DebugType>
+    <NuGetAudit>false</NuGetAudit>
+    <DefaultItemExcludes>$(DefaultItemExcludes);entrega/**</DefaultItemExcludes>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Nucleo/*.cs" />
+    <PackageReference Include="LibreHardwareMonitorLib" Version="[0.9.6]" />
+    <PackageReference Include="System.ServiceProcess.ServiceController" Version="[10.0.12]" />
+    <Compile Include="../Supervisor/Protection.cs" Link="Services.cs"/>
+    <Compile Include="../Base/Nucleo/BoardHandover.cs;../Base/Nucleo/Login.cs;../Base/Nucleo/Motherboard.cs;../Base/Nucleo/ReturnLoss.cs" />
+    <Compile Include="../Base/Nucleo/ClientLossTest.cs;../Base/Nucleo/ReturnLossTest.cs;../Base/Nucleo/SignalTest.cs;../Base/Nucleo/SimulationHandover.cs"/>
+    <Compile Include="../Base/NucleoV2/SensorRead.cs;../Base/NucleoV2/UpgradeTest.cs;../Base/NucleoV2/DeliveryTest.cs"/>
+    <Compile Include="../Base/NucleoV13/CadenceTest.cs"/>
+    <Compile Include="../Base/NucleoV13/CurveChannel.cs"/>
+    <Compile Include="../Base/NucleoV13/FanCurve.cs"/>
+    <Compile Include="../Base/NucleoV13/FeedbackLog.cs"/>
+    <Compile Include="../Base/NucleoV13/LightMetrics.cs"/>
+    <Compile Include="../Base/NucleoV13/MotherboardTest.cs"/>
+    <Compile Include="../Base/NucleoV13/ObservedClocks.cs"/>
+    <Compile Include="../Base/NucleoV13/PageTest.cs"/>
+    <Compile Include="../Base/NucleoV13/ProgressiveTest.cs"/>
+    <Compile Include="../Base/NucleoV13/Pulse.cs"/>
+    <Compile Include="../Base/NucleoV13/RecoveryTest.cs"/>
+    <Compile Include="../Base/NucleoV13/RxDetail.cs"/>
+    <Compile Include="../Base/NucleoV13/RxPage.cs"/>
+    <Compile Include="../Base/NucleoV13/RxWindowTest.cs"/>
+    <Compile Include="../Base/NucleoV13/SensorReadTest.cs"/>
+    <Compile Include="../Base/NucleoV13/Simulation.cs"/>
+    <Compile Include="../Base/NucleoV13/StabilityTest.cs"/>
+    <Compile Include="../Base/NucleoV13/StartupTest.cs"/>
+    <Compile Include="../Base/NucleoV13/ThermalWatch.cs"/>
+  </ItemGroup>
+</Project>

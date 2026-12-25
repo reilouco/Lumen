@@ -1,0 +1,18 @@
+# Ask the maintainer to review safety-sensitive changes before merging.
+# The list is deliberately explicit. GitHub paths are case sensitive.
+/.github/                                      @reilouco
+/SECURITY.md                                   @reilouco
+/CONTRIBUTING.md                               @reilouco
+/src/Termica/                                  @reilouco
+/src/LCD/                                      @reilouco
+/src/Nativos/                                  @reilouco
+/Instalador/                                   @reilouco
+/ferramentas/                                  @reilouco
+/build.py                                      @reilouco
+/requirements.txt                              @reilouco
+/Aplicativo/*.pyw                              @reilouco
+/Aplicativo/inicio_sl.py                       @reilouco
+/Aplicativo/slguard/                           @reilouco
+/Aplicativo/slstudio/                           @reilouco
+/testes/SLGuard/                               @reilouco
+/testes/SLStudio/                              @reilouco

@@ -1,0 +1,40 @@
+name: Feature request / Sugerir um recurso
+description: Describe the need and the desired result. / Explique a necessidade e o resultado desejado.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You can write in English or Portuguese. Check the [roadmap](https://github.com/reilouco/Lumen/blob/main/ROADMAP.md) and existing issues first.
+
+        Pode escrever em português ou inglês. Consulte o plano acima e procure pedidos parecidos.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do? / O que você quer fazer?
+      description: Give one practical example without personal information. / Dê um exemplo prático sem dados pessoais.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How should this work? / Como deveria funcionar?
+      description: What should happen when the feature is disabled? / O que deve acontecer ao desativar o recurso?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: How would we know it works? / Como saberemos se funcionou?
+      description: Mention an example that can be simulated if possible. / Se possível, sugira um exemplo que possa ser simulado.
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Could this affect cooling, USB writes or permissions? / Afeta refrigeração, gravações USB ou permissões?
+      options:
+        - "Unsure / Não sei"
+        - "No / Não"
+        - "Yes / Sim"
+    validations:
+      required: true
