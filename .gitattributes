@@ -1,0 +1,12 @@
+# Keep bytes stable across Windows clients and plugin packaging.
+* -text
+*.png binary
+*.ico binary
+*.rgb binary
+*.pdf binary
+*.cs diff=csharp
+*.py diff=python
+*.pyw diff=python
+*.cpp diff=cpp
+*.h diff=cpp
+*.md diff=markdown
